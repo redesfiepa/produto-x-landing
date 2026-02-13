@@ -1,0 +1,2 @@
+document.getElementById('lead-form').addEventListener('submit',function(e){e.preventDefault();var email=document.getElementById('email').value;document.getElementById('form-msg').textContent='Obrigado — receberá um e-mail em breve.';document.getElementById('lead-form').reset();});
+document.querySelectorAll('.buy').forEach(b=>b.addEventListener('click',()=>alert('Obrigado pelo interesse — iremos contatar.')));

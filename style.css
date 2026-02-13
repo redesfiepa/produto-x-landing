@@ -1,0 +1,17 @@
+:root{--accent:#2563eb;--bg:#f9fbff;--muted:#6b7280}
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.container{max-width:980px;margin:0 auto;padding:24px}
+.hero{background:linear-gradient(90deg,#fff 0%,#f0f9ff 100%);padding:48px 0;text-align:center}
+.logo{height:48px}
+.hero h1{margin:8px 0;font-size:36px}
+.cta{display:inline-block;background:var(--accent);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;padding:16px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+.pricing .plan{background:#fff;padding:16px;border-radius:8px;text-align:center}
+.recommended{border:2px solid var(--accent)}
+.price{font-size:20px;font-weight:700}
+.buy{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px}
+.form-msg{color:var(--muted)}
+.footer{padding:24px;text-align:center;color:var(--muted)}
+.muted{color:var(--muted)}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Produto X — Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <img src="logo.svg" alt="Logo" class="logo"/>
+      <h1>Produto X</h1>
+      <p class="tag">Solução simples para [benefício principal].</p>
+      <a class="cta" href="#pricing" id="cta-top">Quero experimentar</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="benefits">
+      <h2>Por que o Produto X?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Velocidade</h3>
+          <p>Implementação rápida — comece em minutos.</p>
+        </div>
+        <div class="card">
+          <h3>Confiabilidade</h3>
+          <p>Operação estável e monitorada.</p>
+        </div>
+        <div class="card">
+          <h3>Suporte</h3>
+          <p>Equipe pronta para ajudar quando precisar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>Principais recursos</h2>
+      <ul>
+        <li>Relatórios em tempo real</li>
+        <li>Integrações comuns (CRM, ERP)</li>
+        <li>Controle de permissões</li>
+      </ul>
+    </section>
+
+    <section class="testimonial">
+      <blockquote>
+        "O Produto X reduziu nosso tempo de resposta pela metade."<br/>
+        <cite>— Cliente Satisfeito, Empresa Y</cite>
+      </blockquote>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <h2>Planos</h2>
+      <div class="grid">
+        <div class="plan">
+          <h3>Starter</h3>
+          <p class="price">R$ 99/mês</p>
+          <ul>
+            <li>Básico</li>
+            <li>Suporte por e-mail</li>
+          </ul>
+          <button class="buy" data-plan="starter">Assinar</button>
+        </div>
+        <div class="plan recommended">
+          <h3>Pro</h3>
+          <p class="price">R$ 249/mês</p>
+          <ul>
+            <li>Recursos completos</li>
+            <li>Suporte prioritário</li>
+          </ul>
+          <button class="buy" data-plan="pro">Assinar</button>
+        </div>
+        <div class="plan">
+          <h3>Enterprise</h3>
+          <p class="price">Sob consulta</p>
+          <ul>
+            <li>Contratos customizados</li>
+            <li>Onboarding dedicado</li>
+          </ul>
+          <button class="buy" data-plan="enterprise">Contato</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Quer conversar?</h2>
+      <p>Deixe seu e-mail e te retornamos com uma proposta.</p>
+      <form id="lead-form">
+        <input type="email" id="email" placeholder="seu@exemplo.com" required />
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="form-msg" class="muted"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 
